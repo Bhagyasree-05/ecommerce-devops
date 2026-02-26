@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce</title>
+</head>
+<body>
+    <h1>Welcome to E-Commerce Store</h1>
+    <a href="/login">Login</a>
+    <h2>Products:</h2>
+    <ul>
+        {% for product in products %}
+        <li>{{ product.name }} - ₹{{ product.price }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
